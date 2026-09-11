@@ -1,6 +1,19 @@
 {
     "versions": [
         {
+            "package_version": "0.2.1",
+            "download_url": "https://github.com/Fairweather-Furry/btd6_fair/releases/download/v0.2.1/btd6_fair.zip",
+            "sha256": "46615fc11acd048fc2f1c3028f6caf8d892b9079e36b2f0a251294df6989d548",
+            "changelog": [
+                "Oops, I Forgor",
+                "Hi! This release updates the pack. Wild, right?",
+                "Compatible with APWorld version 0.7.1 and Mod version 0.9.1.",
+                "Updated to include the 3 NEW maps since last update (Skull Tweak, Mushroom Grotto, Ascent) as well as moving Ancient Portal from Advanced to Intermediate. Added new hero Dan D'Monke and new tower Skywarden.",
+                "To-Do: Fully set up monkey tower tiers logic. Alter medals visibility to match the newer settings. Double check to see what other settings are needed.",
+                "WILL NOT DO: I will not be adding roundsanity for now to the poptracker. The upkeep and addition of such is too huge of a workload."
+            ]
+        },
+        {
             "package_version": "0.2.0",
             "download_url": "https://github.com/Fairweather-Furry/btd6_fair/releases/download/v0.2.0/btd6_fair.zip",
             "sha256": "faa70ef556c85b4f4a9d1dda07bbc950542b48126d8ef0d4cf633505cc8f57fe",
